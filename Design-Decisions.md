@@ -56,7 +56,7 @@ Below is a short list of implemented input rules:
 Outputs are contained in a `data.frame` with each row providing the result of
 the test performed on the corresponding row of the input matrix.
 
-#### Output categories ####
+### Output categories ###
 
 Columns hold the relevant results that can be divided into 3 main categories:
 
@@ -69,10 +69,12 @@ For example: 1) degrees of freedom, 2) test statistic, 3) p-value, 4) confidence
 3. Input parameters that were chosen for the row. Ordered by their appearance in
 the function call. For example: 1) alternative hypothesis type, 2) mean of null hypothesis, 3) confidence level.
 
+In the output `data.frame` these categories are displayed in order: 1st descriptive statistics, 2nd test output, and 3rd input parameters.
+
 ### Column names ###
 
 Column names of the output are written in consistent fashion and typically have two parts:
-field and specification, separated by a dot.
+*field* and *specification*, separated by a dot.
 
 All the fields are written as a single word and abbreviated if needed:
 
@@ -156,7 +158,7 @@ First occurrence at row 1
 Errors are produced only when the input parameters are not correctly specified.
 
 Warnings are shown in situations when there was something wrong with doing a
-test itself given the specified input parameters.
+test itself given the specified input parameters (i.e. all the values were constant).
 
 Such a decision for warnings was taken because users will typically perform
 multiple tests (one for each row). The function cannot fail when one or few
