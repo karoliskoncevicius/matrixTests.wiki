@@ -2,7 +2,7 @@ This page documents the design choices taken by the package. Any deviation from 
 
 ## Function Names ##
 
-Function names are composed of 3 elements separated by dots where needed:
+Function names are composed of 3 elements separated by underscores where needed:
 
 `[row/col]_testname_variant`
 
