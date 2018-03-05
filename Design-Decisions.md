@@ -1,0 +1,1 @@
+This page documents the design choices taken by the package. Any deviation from these rules should be fixed or documented as an exception case.
