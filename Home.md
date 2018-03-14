@@ -1,4 +1,6 @@
 Wiki for the **matrixTests** package.
 
-[Design Decisions](https://github.com/KKPMW/matrixTests/wiki/Design-Decisions)
+* [Design Decisions](https://github.com/KKPMW/matrixTests/wiki/Design-Decisions)
+* [Future Plans](https://github.com/KKPMW/matrixTests/wiki/Future-Plans)
+
 
