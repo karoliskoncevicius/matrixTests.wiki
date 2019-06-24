@@ -26,7 +26,7 @@ In order to run the benchmarks or inspect the code do the following:
 path <- system.file("benchmarks", package = "matrixTests")
 # all implemented benchmarks
 files <- list.files(path, pattern="\\.R$", full.names=TRUE)
-# run the test file (NOTE: this will print the times in console and generate a png file)
+# run the test file (NOTE: this will print times and generate a png file)
 source(files[1], chdir=TRUE)
 ```
 
@@ -43,7 +43,7 @@ Alternatively - inspect the source files. Parameters that can be adjusted:
 
 ### row_cor_pearson ###
 
-![row_cor_pearson](http://karolis.koncevicius.lt/data/row_cor_onesample.png)
+![row_cor_pearson](http://karolis.koncevicius.lt/data/row_cor_pearson.png)
 
 ### row_flignerkilleen ###
 
