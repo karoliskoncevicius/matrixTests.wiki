@@ -1,21 +1,25 @@
 Instructions for installing `matrixTests` using various sources.
 
-## Installation ##
+### From CRAN ###
 
-From **CRAN**:
+The official release from **CRAN**
 
 ```r
 install.packages("matrixTests")
 ```
 
-Using the `devtools` library:
+### Using devtools ###
+
+Same version, from **GitHub**.
 
 ```r
 library(devtools)
 install_github("KKPMW/matrixTests")
 ```
 
-To install the **developement version** (stable updates not yet on **CRAN**):
+### Development version ###
+
+Developement version contains stable updates not yet on **CRAN**:
 
 ```r
 library(devtools)
