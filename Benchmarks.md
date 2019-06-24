@@ -7,7 +7,7 @@ Running times for the implemented tests.
 - `rnorm()` was used to generate input matrices.
 - Inputs didn't have any special cases (no `NA`, no `Inf`, no missing groups, etc).
 - For tests that had a group parameter all columns were divided into 5 equal groups.
-- For `base` functions tests were performed on each row of a matrix using a for loop().
+- For `base` functions tests were performed on each row of a matrix using a for loop.
 - Running times were calculated using `system.time()` function.
 - Each test was ran 5 times and the median time was used as a run time estimate.
 
