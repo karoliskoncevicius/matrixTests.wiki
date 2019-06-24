@@ -21,7 +21,7 @@ Running times for the implemented tests.
 
 In order to run the benchmarks or inspect the code do the following:
 
-```
+```r
 # path for the benchmark code files
 path <- system.file("benchmarks", package = "matrixTests")
 # all implemented benchmarks
