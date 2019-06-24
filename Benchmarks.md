@@ -79,7 +79,7 @@ Alternatively - inspect the source files. Parameters that can be adjusted:
 
 ### row_t_welch ###
 
-![row_t_welch](http://karolis.koncevicius.lt/data/row_t_welche.png)
+![row_t_welch](http://karolis.koncevicius.lt/data/row_t_welch.png)
 
 ### row_wilcoxon_onesample ###
 
@@ -87,7 +87,7 @@ Alternatively - inspect the source files. Parameters that can be adjusted:
 
 ### row_wilcoxon_paired ###
 
-![row_wilcoxon_paired](http://karolis.koncevicius.lt/data/row_t_paired.png)
+![row_wilcoxon_paired](http://karolis.koncevicius.lt/data/row_wilcoxon_paired.png)
 
 ### row_wilcoxon_twosample ###
 
