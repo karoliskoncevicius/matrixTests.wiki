@@ -13,7 +13,7 @@ Running times for the implemented tests.
 
 ## Notes ##
 
-1. Since all the test were done on "normal" matrices with no missing values - running times may change if missing values are present. For now such cases are not included in the benchmark. Additional benchmarks will be considered if big running time discrepancies are noted in case of NA values, ties, or other special scenarios.
+1. Since all the benchmarks were done on "normal" matrices with no missing values - running times may change if missing values are present. For now such cases are not included in the benchmark. Additional benchmarks will be considered if big running time discrepancies are noted in case of NA values, ties, or other special scenarios.
 
 2. `base` version tests do not do any post-processing, like arranging the results in a data.frame or extracting of p-values. In such cases the running times for `base` tests might increase a bit further.
 
