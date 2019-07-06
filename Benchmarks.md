@@ -45,6 +45,10 @@ Alternatively - inspect the source files. Parameters that can be adjusted:
 
 ![row_cor_pearson](http://karolis.koncevicius.lt/data/row_cor_pearson.png)
 
+### row_f_var ###
+
+![row_f_var](http://karolis.koncevicius.lt/data/row_f_var.png)
+
 ### row_flignerkilleen ###
 
 ![row_flignerkilleen](http://karolis.koncevicius.lt/data/row_flignerkilleen.png)
