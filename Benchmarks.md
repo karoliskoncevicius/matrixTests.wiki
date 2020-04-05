@@ -39,60 +39,60 @@ Alternatively - inspect the source files. Parameters that can be adjusted:
 
 ### row_bartlett ###
 
-![row_bartlett](http://karolis.koncevicius.lt/data/row_bartlett.png)
+![row_bartlett](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_bartlett.png)
 
 ### row_cor_pearson ###
 
-![row_cor_pearson](http://karolis.koncevicius.lt/data/row_cor_pearson.png)
+![row_cor_pearson](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_cor_pearson.png)
 
 ### row_f_var ###
 
-![row_f_var](http://karolis.koncevicius.lt/data/row_f_var.png)
+![row_f_var](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_f_var.png)
 
 ### row_flignerkilleen ###
 
-![row_flignerkilleen](http://karolis.koncevicius.lt/data/row_flignerkilleen.png)
+![row_flignerkilleen](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_flignerkilleen.png)
 
 ### row_jarquebera ###
 
-![row_jarquebera](http://karolis.koncevicius.lt/data/row_jarquebera.png)
+![row_jarquebera](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_jarquebera.png)
 
 ### row_kruskalwallis ###
 
-![row_kruskalwallis](http://karolis.koncevicius.lt/data/row_kruskalwallis.png)
+![row_kruskalwallis](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_kruskalwallis.png)
 
 ### row_oneway_equalvar ###
 
-![row_oneway_equalvar](http://karolis.koncevicius.lt/data/row_oneway_equalvar.png)
+![row_oneway_equalvar](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_oneway_equalvar.png)
 
 ### row_oneway_welch ###
 
-![row_oneway_welch](http://karolis.koncevicius.lt/data/row_oneway_welch.png)
+![row_oneway_welch](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_oneway_welch.png)
 
 ### row_t_equalvar ###
 
-![row_t_equalvar](http://karolis.koncevicius.lt/data/row_t_equalvar.png)
+![row_t_equalvar](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_t_equalvar.png)
 
 ### row_t_onesample ###
 
-![row_t_onesample](http://karolis.koncevicius.lt/data/row_t_onesample.png)
+![row_t_onesample](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_t_onesample.png)
 
 ### row_t_paired ###
 
-![row_t_paired](http://karolis.koncevicius.lt/data/row_t_paired.png)
+![row_t_paired](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_t_paired.png)
 
 ### row_t_welch ###
 
-![row_t_welch](http://karolis.koncevicius.lt/data/row_t_welch.png)
+![row_t_welch](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_t_welch.png)
 
 ### row_wilcoxon_onesample ###
 
-![row_wilcoxon_onesample](http://karolis.koncevicius.lt/data/row_wilcoxon_onesample.png)
+![row_wilcoxon_onesample](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_wilcoxon_onesample.png)
 
 ### row_wilcoxon_paired ###
 
-![row_wilcoxon_paired](http://karolis.koncevicius.lt/data/row_wilcoxon_paired.png)
+![row_wilcoxon_paired](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_wilcoxon_paired.png)
 
 ### row_wilcoxon_twosample ###
 
-![row_wilcoxon_twosample](http://karolis.koncevicius.lt/data/row_wilcoxon_twosample.png)
+![row_wilcoxon_twosample](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_wilcoxon_twosample.png)
