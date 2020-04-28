@@ -96,3 +96,7 @@ Alternatively - inspect the source files. Parameters that can be adjusted:
 ### row_wilcoxon_twosample ###
 
 ![row_wilcoxon_twosample](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_wilcoxon_twosample.png)
+
+### row_waerden ###
+
+![row_waerden](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_waerden.png)
