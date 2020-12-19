@@ -9,4 +9,4 @@ Fixed:
 
 Pending:
 
--[In certain cases Fligner-Killeen test returns NaN statistic and NA p-value](https://r.789695.n4.nabble.com/Silent-failure-with-NA-results-in-fligner-test-td4767085.html)
+- [In certain cases Fligner-Killeen test can return a NaN statistic with a NA p-value](https://r.789695.n4.nabble.com/Silent-failure-with-NA-results-in-fligner-test-td4767085.html)
