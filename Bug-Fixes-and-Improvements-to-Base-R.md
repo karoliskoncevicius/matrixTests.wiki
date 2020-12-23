@@ -3,9 +3,9 @@ Development of this package has led to a few upstream bug-fix proposals to base 
 Fixed:
 
 - [Result with a significant p-value for a special constant variance case in Fligner-Killeen test](https://stat.ethz.ch/pipermail/r-devel/2019-June/078038.html)
-- [Inconsistent and unnecessary removal of infinite values in the paired version Wilcoxon test](https://r.789695.n4.nabble.com/Inconsistencies-in-wilcox-test-td4760525.html)
-- [Tolerance issues for detecting ties in Wilcoxon tests](https://r.789695.n4.nabble.com/Inconsistencies-in-wilcox-test-td4760525.html)
-- [Missing information about the use of `exact=FALSE` argument in Wilcoxon tests](https://r.789695.n4.nabble.com/Inconsistencies-in-wilcox-test-td4760525.html)
+- [Inconsistent and unnecessary removal of infinite values in the paired version Wilcoxon test](https://stat.ethz.ch/pipermail/r-devel/2019-December/078774.html)
+- [Tolerance issues for detecting ties in Wilcoxon tests](https://stat.ethz.ch/pipermail/r-devel/2019-December/078774.html)
+- [Missing information about the use of `exact=FALSE` argument in Wilcoxon tests](https://stat.ethz.ch/pipermail/r-devel/2019-December/078774.html)
 
 Pending:
 
