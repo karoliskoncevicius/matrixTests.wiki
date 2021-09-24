@@ -41,6 +41,10 @@ Alternatively - inspect the source files. Parameters that can be adjusted:
 
 ![row_bartlett](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_bartlett.png)
 
+### row_brownforsythe ###
+
+![row_brownforsythe](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_brownforsythe.png)
+
 ### row_cor_pearson ###
 
 ![row_cor_pearson](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_cor_pearson.png)
@@ -85,6 +89,10 @@ Alternatively - inspect the source files. Parameters that can be adjusted:
 
 ![row_t_welch](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_t_welch.png)
 
+### row_waerden ###
+
+![row_waerden](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_waerden.png)
+
 ### row_wilcoxon_onesample ###
 
 ![row_wilcoxon_onesample](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_wilcoxon_onesample.png)
@@ -96,7 +104,3 @@ Alternatively - inspect the source files. Parameters that can be adjusted:
 ### row_wilcoxon_twosample ###
 
 ![row_wilcoxon_twosample](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_wilcoxon_twosample.png)
-
-### row_waerden ###
-
-![row_waerden](http://karolis.koncevicius.lt/data/matrixtests/benchmarks/row_waerden.png)
