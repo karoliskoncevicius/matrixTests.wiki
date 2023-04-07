@@ -241,6 +241,8 @@ row_oneway_welch(x=x[-1], g=g[-1])
 1       4          2          1  1.440393 0.02349341 0.8968457
 ```
 
-Other parameters might allow or not allow `NA` values depending on context. For
-example you cannot specify `NA` as wanted confidence level when doing a test
-because not knowing your confidence level makes little sense.
+Other parameters might allow or not allow `NA` values depending on context.
+For example you cannot specify `NA` as wanted null when doing a test
+because not knowing your null hypothesis makes little sense.
+
+On the other hand specifying `NA` for a confidence level will suppress confidence intervals and increase the computation speed.
