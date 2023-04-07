@@ -245,4 +245,4 @@ Other parameters might allow or not allow `NA` values depending on context.
 For example you cannot specify `NA` as wanted null when doing a test
 because not knowing your null hypothesis makes little sense.
 
-On the other hand specifying `NA` for a confidence level will suppress confidence intervals and increase the computation speed.
+On the other hand specifying `NA` as a confidence level will suppress confidence intervals and increase computation speed.
